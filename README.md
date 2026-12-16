@@ -173,40 +173,18 @@ MediCare addresses important challenges such as:
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
-MediCare follows a **three-tier client-server architecture** that separates the presentation layer, application logic, and database layer.
+MediCare follows a three-tier architecture consisting of the
+Frontend (React), Backend (Spring Boot), and Database (PostgreSQL).
 
-```text
-              ┌──────────────────────────────┐
-              │       React Frontend         │
-              │                              │
-              │    Admin | Doctor | Patient  │
-              └──────────────┬───────────────┘
-                             │
-                       Axios / HTTP
-                       REST APIs / SSE
-                             │
-                             ▼
-              ┌──────────────────────────────┐
-              │     Spring Boot Backend      │
-              │                              │
-              │        Controllers           │
-              │          Services             │
-              │        Repositories           │
-              │     Spring Security + JWT    │
-              └──────────────┬───────────────┘
-                             │
-                      Spring Data JPA
-                         Hibernate
-                             │
-                             ▼
-              ┌──────────────────────────────┐
-              │         PostgreSQL           │
-              │                              │
-              │       Healthcare Data        │
-              └──────────────────────────────┘
-```
+<p align="center">
+  <img
+    src="docs/images/medicare-system-architecture.png"
+    alt="MediCare System Architecture"
+    width="100%"
+  />
+</p>
 
 ### Request-Response Lifecycle
 
